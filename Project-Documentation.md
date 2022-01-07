@@ -7,7 +7,7 @@ Predict the content of a file or Predict the input directly from micro?
 * Test, Review: Angelo
 
 ## Setup
-* Olivier: Linux, Pip
+* Olivier: WSL, Pip
 * Angelo: Windows, Conda
 
 ## Decisions
