@@ -23,3 +23,7 @@ Forward and Backslashes
 # Testing
 * 1 File for "Simple" Unittest
 * 1 File for Parametrized Unittest
+
+# Architecture etc.
+
+[Powerpoint](https://fhnw365-my.sharepoint.com/:p:/g/personal/angelo_ciccarelli_students_fhnw_ch/EfWJLuKp-f5EuLv20prWNdgBZHhPPCit6iejmAFguAZUeg?email=olivier.bron%40students.fhnw.ch&e=uD48s2)
